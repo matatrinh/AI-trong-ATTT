@@ -1,0 +1,5 @@
+torch>=2.7
+numpy>=2.0
+scikit-learn>=1.6
+joblib>=1.4
+

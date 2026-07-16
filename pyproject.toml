@@ -1,0 +1,15 @@
+[project]
+name = "web-attack-cnn-demo"
+version = "0.1.0"
+description = "CNN demo for HTTP CSIC 2010 web attack detection"
+requires-python = ">=3.11"
+dependencies = [
+  "torch>=2.7",
+  "numpy>=2.0",
+  "scikit-learn>=1.6",
+  "joblib>=1.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
